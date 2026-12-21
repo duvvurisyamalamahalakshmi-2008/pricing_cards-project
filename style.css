@@ -1,3 +1,4 @@
+
 *{
     box-sizing: border-box;
 }
@@ -45,13 +46,12 @@ body{
 ul{
     list-style:none;
 }
-.card {
-    background-color: white;
+.card{
+    background-color:white;
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    text-align: center;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    text-align:center;
 }
 .card h2{
     color:#222;
@@ -97,7 +97,9 @@ ul{
 .choose-btn:hover{
     background-color:#1d4ed8;
 }
-
+.card{
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
 .card:hover{
     transform: translateY(-6px);
     box-shadow:0 16px 32px rgba(15,23,42,0.15);
@@ -120,11 +122,12 @@ ul{
     .card{
         transition:none;
     }
-    .card:hover {
-    transform: none;
+    .card:hover[
+        transform : none;
+    ]
 }
-}
-button:focus-visible {
+button : focus-visible{
     outline: 3px solid #f59e0b;
     outline-offset: 3px;
 }
+
