@@ -1,4 +1,5 @@
-var button={
+
+    var button={
     monthly: document.getElementById("monthly"),
     yearly: document.getElementById("yearly"),
 };
