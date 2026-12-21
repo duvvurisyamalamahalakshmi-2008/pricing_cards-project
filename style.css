@@ -1,0 +1,131 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial,sans-serif;
+    background-color:#f4f6fb;
+    margin:0;
+    padding:0;
+}
+.pricing-section{
+    text-align:center;
+    padding: 40px 20px;
+}
+.pricing-section h1{
+    font-size:32px;
+    color:#222;
+}
+.pricing-section p{
+    color:#666;
+    font-size: 16px;
+}
+.billing-toggle{
+    margin:25px 0;
+}
+.billing-toggle button {
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+    background-color: #ddd;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.billing-toggle button.active {
+    background-color: #2563eb;
+    color: white;
+}
+.pricing-container{
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    max-width:1100px;
+    margin: 40px auto;
+}
+ul{
+    list-style:none;
+}
+.card{
+    background-color:white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align:center;
+}
+.card h2{
+    color:#222;
+    font-size:24px;
+}
+.price{
+    font-size:32px;
+    font-weight: bold;
+    color: #2563eb;
+}
+.unit{
+    color:#777;
+    font-size: 14px;
+}
+.card ul{
+    list-style:none;
+    padding: 0;
+    line-height:2.5;
+}
+.popular{
+    border : 2px solid #2563eb;
+    transform: scale(1.05);
+}
+.popular:hover {
+    transform: translateY(-6px) scale(1.05);
+}
+.badge{
+    background-color: #2563eb;
+    color:white;
+    padding: 6px 12px;
+    border-radius:20px;
+    font-size: 12px;
+}
+.choose-btn{
+    background-color:#2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius : 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.choose-btn:hover{
+    background-color:#1d4ed8;
+}
+.card{
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow:0 16px 32px rgba(15,23,42,0.15);
+}
+#monthly.active,#yearly.active{
+    background-color: #2196f3;
+    color: white;
+    border-style:none;
+}
+@media screen and (max-width: 800px){
+    .pricing-container{
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+    .popular{
+        order:-1;
+    }
+}
+@media (prefers-reduced-motion:reduce){
+    .card{
+        transition:none;
+    }
+    .card:hover[
+        transform : none;
+    ]
+}
+button : focus-visible{
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
