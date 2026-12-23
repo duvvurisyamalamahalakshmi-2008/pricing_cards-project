@@ -122,9 +122,9 @@ ul{
     .card{
         transition:none;
     }
-    .card:hover[
+    .card:hover{
         transform : none;
-    ]
+    }
 }
 button : focus-visible{
     outline: 3px solid #f59e0b;
